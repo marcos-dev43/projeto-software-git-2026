@@ -1,0 +1,1 @@
+Atividade prática de Gerenciamento de Configuração utilizando Git e GitHub.
